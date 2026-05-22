@@ -1,0 +1,167 @@
+{
+  "scales": [
+    {
+      "scale_code": "AILS-CT",
+      "version_code": "v2026-doc",
+      "role_type": "teacher",
+      "title": "高校教师人工智能素养量表 AILS-CT",
+      "description": "面向高校教师的人工智能素养测评量表（已去掉检测性题目）。5 点 Likert 量表：1=很不符合，2=不符合，3=一般，4=符合，5=很符合。",
+      "response_labels": ["很不符合", "不符合", "一般", "符合", "很符合"],
+      "dimensions": [
+        {
+          "code": "AIA",
+          "name": "人工智能态度",
+          "subtitle": "接纳态度、批判思维",
+          "sort_order": 1,
+          "is_common_core": true,
+          "items": [
+            {"item_code": "T-AIA-01", "sort_order": 1, "stem": "我会主动了解、探索和学习新的人工智能产品或技术，例如参加培训或自主探索新工具。"},
+            {"item_code": "T-AIA-02", "sort_order": 2, "stem": "我能够认识到人工智能在教学、科研与生活中的实际用途和潜在价值，如AI能够提升教学效率或改善学生学习体验。"},
+            {"item_code": "T-AIA-03", "sort_order": 3, "stem": "我知道人工智能技术的发展能给人类生存和发展带来诸多好处，同时也会关注可能引发的社会争议和潜在风险。"},
+            {"item_code": "T-AIA-04", "sort_order": 4, "stem": "我愿意接受人工智能的帮助来解决问题或完成任务，例如在教学或科研中使用生成式人工智能进行辅助。"}
+          ]
+        },
+        {
+          "code": "AIK",
+          "name": "人工智能知识",
+          "subtitle": "基础知识、应用认知",
+          "sort_order": 2,
+          "is_common_core": true,
+          "items": [
+            {"item_code": "T-AIK-01", "sort_order": 1, "stem": "我知道人工智能是一种用机器模拟、扩展人类感知的技术。"},
+            {"item_code": "T-AIK-02", "sort_order": 2, "stem": "我明白人工智能是通过数据分析、机器学习算法等技术实现的。"},
+            {"item_code": "T-AIK-03", "sort_order": 3, "stem": "我能基本掌握至少一种编程语言的基础语法（如Python、R、Java），能够编写简单的代码实现一些人工智能应用，例如分类或预测任务。"},
+            {"item_code": "T-AIK-04", "sort_order": 4, "stem": "我了解不同类型的机器学习算法（如决策树、支持向量机）和深度学习模型（如卷积神经网络、循环神经网络），了解相关算法在人工智能中的应用场景。"},
+            {"item_code": "T-AIK-05", "sort_order": 5, "stem": "我知道人工智能的发展经历了从理论到实践、从技术起步到不断突破的多个阶段，并了解人工智能发展过程中的重要历史事件（如图灵测试的提出、深蓝战胜世界冠军等）。"},
+            {"item_code": "T-AIK-06", "sort_order": 6, "stem": "我能够举例说明常见的人工智能产品（如ChatGPT、DeepSeek、Midjourney、Sora），同时了解人工智能在日常生活中的典型应用（如人脸识别、自动驾驶、业务分析等）。"},
+            {"item_code": "T-AIK-07", "sort_order": 7, "stem": "我了解人工智能正逐步迈向通用人工智能（AGI），未来将广泛应用于各种场景，如生成式人工智能等技术将在教育教学及其他领域得到广泛应用。"}
+          ]
+        },
+        {
+          "code": "AIC",
+          "name": "人工智能能力",
+          "subtitle": "AI 识别、应用、创新能力",
+          "sort_order": 3,
+          "is_common_core": true,
+          "items": [
+            {"item_code": "T-AIC-01", "sort_order": 1, "stem": "我能够区分人工智能技术或产品与传统信息技术的不同，并识别 AI 生成的图片、文字等内容。"},
+            {"item_code": "T-AIC-02", "sort_order": 2, "stem": "我会主动学习并获取自己需要的人工智能产品，并将其融入我的教学设计。"},
+            {"item_code": "T-AIC-03", "sort_order": 3, "stem": "在学习和工作中，我会借助人工智能工具（如智能翻译工具、文本润色工具）提高效率。"},
+            {"item_code": "T-AIC-04", "sort_order": 4, "stem": "我能够与他人分享或交流使用人工智能产品的经验。"},
+            {"item_code": "T-AIC-05", "sort_order": 5, "stem": "我能够对人工智能推理过程和所得结论保持批判性态度，并根据反馈内容进行信息校正与调整。"},
+            {"item_code": "T-AIC-06", "sort_order": 6, "stem": "我能合理使用人工智能技术提出创新想法和创新方案，例如为生活或工作中的具体问题提出解决思路。"},
+            {"item_code": "T-AIC-07", "sort_order": 7, "stem": "我能够创新性地运用开源平台搭建简单的人工智能应用或利用人工智能技术开发简单的AI产品。"}
+          ]
+        },
+        {
+          "code": "AIE",
+          "name": "人工智能伦理",
+          "subtitle": "风险意识、道德考量",
+          "sort_order": 4,
+          "is_common_core": true,
+          "items": [
+            {"item_code": "T-AIE-01", "sort_order": 1, "stem": "我理解人工智能可能会带来数据泄露等风险，并能够在使用 AI 工具时主动保护个人隐私，例如不会在与AI交流的过程中暴露自己的个人信息。"},
+            {"item_code": "T-AIE-02", "sort_order": 2, "stem": "我理解在设计、开发、使用人工智能过程中可能存在的技术偏见、算法歧视等现象，例如算法在性别或种族上的潜在歧视。"},
+            {"item_code": "T-AIE-03", "sort_order": 3, "stem": "我在使用人工智能产品时能够遵守相关法律法规。"},
+            {"item_code": "T-AIE-04", "sort_order": 4, "stem": "我认为人工智能应以服务人类为本，并在人机交互与人机协同（如使用 ChatGPT 等人工智能产品时）的过程中保持人类主导地位。"},
+            {"item_code": "T-AIE-05", "sort_order": 5, "stem": "我在使用人工智能过程中会遵循公正、正义、诚信等社会道德观念，能够在人工智能使用中判断道德边界，例如避免侵犯他人的隐私或利益。"},
+            {"item_code": "T-AIE-06", "sort_order": 6, "stem": "我认为人工智能的开发者和使用者应共同确保技术安全可控，并推动其实现可持续发展。"}
+          ]
+        },
+        {
+          "code": "AIP",
+          "name": "人工智能培育",
+          "subtitle": "教育实践、科研能力、专业发展",
+          "sort_order": 5,
+          "is_common_core": false,
+          "items": [
+            {"item_code": "T-AIP-01", "sort_order": 1, "stem": "我能运用人工智能技术开发智能化教学资源（如智能助教、自适应练习、实时反馈等），满足学生的个性化需求。"},
+            {"item_code": "T-AIP-02", "sort_order": 2, "stem": "我能够在课程设计中有效融入人工智能工具，以提升课堂互动性和学生参与度。"},
+            {"item_code": "T-AIP-03", "sort_order": 3, "stem": "我会使用人工智能分析工具评估教学效果，并根据结果及时改进教学策略。"},
+            {"item_code": "T-AIP-04", "sort_order": 4, "stem": "我已参与或主持过人工智能相关的科研项目（含课题、论文、专利或标准制定）。"},
+            {"item_code": "T-AIP-05", "sort_order": 5, "stem": "我经常与其他学科的教师或研究者合作开展人工智能相关的跨学科研究。"},
+            {"item_code": "T-AIP-06", "sort_order": 6, "stem": "我会定期参加人工智能相关培训或继续教育课程，以持续提升自身能力。"},
+            {"item_code": "T-AIP-07", "sort_order": 7, "stem": "我会根据人工智能技术的最新发展不断更新教学理念并拓展专业能力。"}
+          ]
+        }
+      ]
+    },
+    {
+      "scale_code": "AILS-CS",
+      "version_code": "v2026-doc",
+      "role_type": "student",
+      "title": "高校学生人工智能素养量表 AILS-CS",
+      "description": "面向高校学生的人工智能素养测评量表（已去掉检测性题目）。5 点 Likert 量表：1=很不符合，2=不符合，3=一般，4=符合，5=很符合。",
+      "response_labels": ["很不符合", "不符合", "一般", "符合", "很符合"],
+      "dimensions": [
+        {
+          "code": "AIA",
+          "name": "人工智能态度",
+          "subtitle": "接受意愿、情感判断",
+          "sort_order": 1,
+          "is_common_core": true,
+          "items": [
+            {"item_code": "S-AIA-01", "sort_order": 1, "stem": "我会主动了解、探索和学习新的人工智能产品或技术。"},
+            {"item_code": "S-AIA-02", "sort_order": 2, "stem": "在日常生活中，我会主动去关注人工智能前沿资讯。"},
+            {"item_code": "S-AIA-03", "sort_order": 3, "stem": "我知道人工智能技术的发展能给人类生存和发展带来诸多好处，同时也会关注可能引发的社会争议和潜在风险。"},
+            {"item_code": "S-AIA-04", "sort_order": 4, "stem": "我愿意接受人工智能的帮助来解决问题或完成任务，例如在工作或学习中使用生成式人工智能进行辅助。"}
+          ]
+        },
+        {
+          "code": "AIK",
+          "name": "人工智能知识",
+          "subtitle": "AI 基本概念、AI 技术知识、AI 应用发展",
+          "sort_order": 2,
+          "is_common_core": true,
+          "items": [
+            {"item_code": "S-AIK-01", "sort_order": 1, "stem": "我知道人工智能是一种用机器模拟、扩展人类感知的技术。"},
+            {"item_code": "S-AIK-02", "sort_order": 2, "stem": "我明白人工智能是通过数据分析、机器学习算法等技术实现的。"},
+            {"item_code": "S-AIK-03", "sort_order": 3, "stem": "我能基本掌握至少一种编程语言的基础语法（如Python、R、Java），能够编写简单的代码实现一些人工智能应用，例如分类或预测任务。"},
+            {"item_code": "S-AIK-04", "sort_order": 4, "stem": "我熟悉不同类型的机器学习算法（如决策树、支持向量机、神经网络）和深度学习模型（如卷积神经网络、循环神经网络），了解这些算法在人工智能中的应用场景。"},
+            {"item_code": "S-AIK-05", "sort_order": 5, "stem": "我知道人工智能的发展经历了从理论到实践、从技术起步到不断突破的多个阶段，并了解人工智能发展过程中的重要历史事件（如图灵测试的提出、深蓝战胜世界冠军等）。"},
+            {"item_code": "S-AIK-06", "sort_order": 6, "stem": "我能列举出目前国内外各种常见的人工智能产品，例如 ChatGPT、NewBing、文心一言、Midjourney 等。"},
+            {"item_code": "S-AIK-07", "sort_order": 7, "stem": "我了解人工智能在日常生活中的一些常见应用，例如人脸识别、自动驾驶、智能金融、智能医疗、语音助手等众多场景。"},
+            {"item_code": "S-AIK-08", "sort_order": 8, "stem": "我知道人工智能正向通用性人工智能转变，未来将广泛应用于各个场景，如生成式人工智能和可解释人工智能的发展趋势。"}
+          ]
+        },
+        {
+          "code": "AIC",
+          "name": "人工智能能力",
+          "subtitle": "AI 识别、应用、创新能力",
+          "sort_order": 3,
+          "is_common_core": true,
+          "items": [
+            {"item_code": "S-AIC-01", "sort_order": 1, "stem": "我能够区分人工智能技术或产品和传统信息技术的不同、能够辨别自己是否在与人工智能交流互动。"},
+            {"item_code": "S-AIC-02", "sort_order": 2, "stem": "我能够识别人工智能生成的内容，例如分辨图片是否经过 AI 工具生成或文字是否由 AI 撰写。"},
+            {"item_code": "S-AIC-03", "sort_order": 3, "stem": "我能够自主获取到自己需要的人工智能产品。"},
+            {"item_code": "S-AIC-04", "sort_order": 4, "stem": "我曾使用过生成式人工智能产品，如 ChatGPT、文心一言、豆包、Kimi 等。"},
+            {"item_code": "S-AIC-05", "sort_order": 5, "stem": "在学习和工作中，我会借助人工智能工具（如智能翻译、文本润色等）提高效率。"},
+            {"item_code": "S-AIC-06", "sort_order": 6, "stem": "我愿意与他人分享和交流使用人工智能产品的经验。"},
+            {"item_code": "S-AIC-07", "sort_order": 7, "stem": "我能够对人工智能给出的预设结果保持辩证批判的态度。"},
+            {"item_code": "S-AIC-08", "sort_order": 8, "stem": "我能够对人工智能推理过程和所得结论保持批判性态度，并根据反馈内容进行信息校正。"},
+            {"item_code": "S-AIC-09", "sort_order": 9, "stem": "我能合理使用人工智能技术提出创新想法和创新方案，例如为生活或工作中的具体问题提出人工智能解决思路。"},
+            {"item_code": "S-AIC-10", "sort_order": 10, "stem": "我能够创新性的运用开源平台搭建简单的人工智能应用或利用人工智能技术开发简单的 AI 产品。"}
+          ]
+        },
+        {
+          "code": "AIE",
+          "name": "人工智能伦理",
+          "subtitle": "风险意识、伦理道德",
+          "sort_order": 4,
+          "is_common_core": true,
+          "items": [
+            {"item_code": "S-AIE-01", "sort_order": 1, "stem": "我在使用人工智能工具时会注重保护隐私，例如不会在与 AI 交流的过程中暴露自己的个人信息。"},
+            {"item_code": "S-AIE-02", "sort_order": 2, "stem": "我知道人工智能可能带来数据泄露、数据偏见等风险，例如面部识别技术可能导致的信息泄露风险。"},
+            {"item_code": "S-AIE-03", "sort_order": 3, "stem": "我了解在设计、开发、使用人工智能过程可能中存在的技术偏见、算法偏见、算法歧视等现象，例如算法在性别或种族上的潜在歧视。"},
+            {"item_code": "S-AIE-04", "sort_order": 4, "stem": "我在使用人工智能产品时能够遵守相关法律法规。"},
+            {"item_code": "S-AIE-05", "sort_order": 5, "stem": "我明白人工智能本质是服务于人类，而非取代人类。"},
+            {"item_code": "S-AIE-06", "sort_order": 6, "stem": "我认为人机交互与人机协同的过程中（例如使用 ChatGPT 等人工智能产品时），人类起主导作用。"},
+            {"item_code": "S-AIE-07", "sort_order": 7, "stem": "我在使用人工智能过程中会遵循公正、正义、诚信等社会道德观念，能够在人工智能使用中判断道德边界，例如避免侵犯他人的隐私或利益。"},
+            {"item_code": "S-AIE-08", "sort_order": 8, "stem": "我认为人工智能的开发者和使用者应共同确保技术安全可控，并推动其实现可持续发展。"},
+            {"item_code": "S-AIE-09", "sort_order": 9, "stem": "我认为在使用或开发人工智能技术时，应考虑对社会和他人可能造成的影响并承担相应的责任。"}
+          ]
+        }
+      ]
+    }
+  ]
+}
